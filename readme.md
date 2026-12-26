@@ -1,4 +1,4 @@
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 This is all the stuff for my disseration. Titled:
 > "Creating a Python framework to teach year 7's how autonomous vehicles work using reinforcement learning"
